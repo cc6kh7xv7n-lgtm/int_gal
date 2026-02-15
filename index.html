@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1>Interactive Photo Gallery</h1>
+
+  <div class="filters">
+    <button data-filter="all">All</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="people">People</button>
+    <button data-filter="abstract">Abstract</button>
+  </div>
+
+  <div class="gallery">
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/300/200?random=1" />
+    </div>
+    <div class="image" data-category="people">
+      <img src="https://picsum.photos/300/200?random=2" />
+    </div>
+    <div class="image" data-category="abstract">
+      <img src="https://picsum.photos/300/200?random=3" />
+    </div>
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/300/200?random=4" />
+    </div>
+    <div class="image" data-category="people">
+      <img src="https://picsum.photos/300/200?random=5" />
+    </div>
+    <div class="image" data-category="abstract">
+      <img src="https://picsum.photos/300/200?random=6" />
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" />
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
